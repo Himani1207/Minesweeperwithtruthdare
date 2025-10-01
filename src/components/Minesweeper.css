@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f")
+      no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(6px);
+  }
+  
+  .game-container {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    color: #fff;
+  }
+  
+  .game-container h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+  
+  .game-container p {
+    font-size: 18px;
+    margin: 5px 0;
+  }
+  
+  .game-container button {
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #444;
+    color: #fff;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .game-container button:hover {
+    background: #666;
+    transform: scale(1.05);
+  }
+  
+  /* Revealed cell */
+  .game-container button.revealed {
+    background: #eaeaea;
+    color: black;
+  }
+  
+  /* Number colors */
+  .game-container button.num-1 {
+    color: blue;
+  }
+  .game-container button.num-2 {
+    color: green;
+  }
+  .game-container button.num-3 {
+    color: red;
+  }
+  
+  /* Restart button */
+  .game-container > button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #ff416c;
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .game-container > button:hover {
+    background: linear-gradient(45deg, #ff4b2b, #ff416c);
+    transform: scale(1.1);
+  }
+  
